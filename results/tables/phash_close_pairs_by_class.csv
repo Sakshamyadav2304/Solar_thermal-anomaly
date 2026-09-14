@@ -1,0 +1,7 @@
+distance,No-Anomaly,Cell,Cell-Multi,Cracking,Diode,Diode-Multi,Offline-Module,Hot-Spot,Hot-Spot-Multi,Shadowing,Soiling,Vegetation
+0,0,0,0,0,2,0,2,0,0,11,0,1
+2,6,2,0,0,2,0,0,0,0,0,0,7
+4,65,26,1,0,6,0,8,0,0,0,0,29
+6,429,156,14,4,62,1,41,0,2,2,3,147
+8,2457,472,46,3,345,9,115,0,3,5,3,461
+10,11317,1239,149,22,1319,20,345,8,18,25,6,1116

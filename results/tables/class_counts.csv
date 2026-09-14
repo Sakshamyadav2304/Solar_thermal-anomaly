@@ -1,0 +1,13 @@
+label,count,percent,readme_count,matches_readme
+No-Anomaly,10000,50.0,10000,True
+Cell,1877,9.38,1877,True
+Cell-Multi,1288,6.44,1288,True
+Cracking,940,4.7,941,False
+Diode,1499,7.5,1499,True
+Diode-Multi,175,0.88,175,True
+Offline-Module,827,4.14,828,False
+Hot-Spot,249,1.25,251,False
+Hot-Spot-Multi,246,1.23,247,False
+Shadowing,1056,5.28,1056,True
+Soiling,204,1.02,205,False
+Vegetation,1639,8.2,1639,True

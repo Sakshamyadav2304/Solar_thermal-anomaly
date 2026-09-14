@@ -1,0 +1,4 @@
+split,threshold,groups_crossing_parts,pairs_train_val,pairs_train_test,pairs_val_test,val_images_with_train_twin,test_images_with_train_twin
+group,4,0,0,0,0,0,0
+random,4,41,21,33,6,18,26
+paper,4,30,39,,,32,

@@ -1,0 +1,14 @@
+label,threshold,images,groups,largest,in_groups_of_2_or_more
+No-Anomaly,4,10000,9939,12,95
+Cell,4,1877,1854,9,35
+Cell-Multi,4,1288,1287,2,2
+Cracking,4,940,940,1,0
+Diode,4,1499,1489,3,19
+Diode-Multi,4,175,175,1,0
+Offline-Module,4,827,817,3,19
+Hot-Spot,4,249,249,1,0
+Hot-Spot-Multi,4,246,246,1,0
+Shadowing,4,1056,1045,2,22
+Soiling,4,204,204,1,0
+Vegetation,4,1639,1610,10,41
+Total,4,20000,19855,12,233
