@@ -1,0 +1,5 @@
+method,run_name,train_acc_at_best,val_accuracy,val_macro_f1,val_auroc
+[1] gamma + CNN,hwang_cnn_binary_paper_train_gamma_s42,0.978,0.9195,0.9194661556519127,0.9640690000000001
+"[1] CNN, no preprocessing",hwang_cnn_binary_paper_train_none_s42,0.976375,0.91475,0.9147231324569197,0.9687713750000001
+"[1] XGBoost, 5 statistics",xgb_hwang_binary_paper_train_s42,0.8428125,0.804,0.8031554878316698,0.874945125
+"[2] MobileNetV2, ImageNet weights",mobilenet_v2_binary_paper_train_none_pt_s42,0.8899375,0.91275,0.9126048749326303,0.963168
