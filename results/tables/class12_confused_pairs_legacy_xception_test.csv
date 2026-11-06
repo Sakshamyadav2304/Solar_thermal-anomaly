@@ -1,0 +1,6 @@
+true,predicted,count,share_of_true_class,ranked_by
+Soiling,Cell-Multi,18,0.2,share
+Cell-Multi,Cell,97,0.16753022452504318,share
+Cell-Multi,Vegetation,89,0.153713298791019,share
+Offline-Module,No-Anomaly,51,0.13709677419354838,share
+Diode-Multi,Diode,10,0.1282051282051282,share
