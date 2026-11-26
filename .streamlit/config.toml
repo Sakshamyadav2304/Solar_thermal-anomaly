@@ -1,0 +1,14 @@
+# the demo runs offline: no usage statistics, no start-up prompt, no external IP lookup, no deploy button
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = true
+address = "localhost"
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+primaryColor = "#2a78d6"
